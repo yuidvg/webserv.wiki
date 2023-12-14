@@ -1,1 +1,1 @@
-merge作業時: チームメイトとreviewする
+> merge作業時: チームメイトとreviewする
