@@ -1,0 +1,1 @@
+>HTTPステータスコード → [IIS での HTTP 状態コード](https://learn.microsoft.com/ja-jp/troubleshoot/developer/webapps/iis/www-administration-management/http-status-code)
