@@ -1,3 +1,12 @@
+**命名規則**
+| 名前 | 命名規則   |
+|------|------------|
+| 変数 | camelCase  |
+| 関数 | snake_case |
+| クラス | PascalCase |
+| ファイル | snake_case |
+| 定教 | CONSTANT_CASE |
+
 **実装の流れ**
 > 1. **configファイルを読み込む**<br>
 > configファイルの解析<br>
