@@ -1,4 +1,4 @@
-> [公式ドキュメント](https://nginx.org/en/docs/)
+[公式ドキュメント](https://nginx.org/en/docs/)
 ### Nginxとは
 > webサーバーのアーキテクチャ<br>
 > [2015年Webサーバアーキテクチャ序論](https://blog.yuuk.io/entry/2015-webserver-architecture)
