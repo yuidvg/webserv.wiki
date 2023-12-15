@@ -21,20 +21,10 @@ CGIスクリプトのファイルパス
 > CGIスクリプトを実行するためのファイルパスを指定する。<br>
 > CGIスクリプトはサーバー側で動的なコンテンツを生成するために使用される。
 
-**`autoindex`**: `bool`  
-ディレクトリの内容をブラウザ上で表示するか（`on` | `off`）  
-> `on`に設定すると、指定したディレクトリの内容を一覧表示する。<br>
-> ディレクトリ内のファイル一覧をユーザーに提示したい場合に有効。
-
 **`upload_path`**: `string`  
 アップロードされたファイルの保存先パス  
 > ファイルアップロードを受け入れるルートで、アップロードされたファイルが保存される場所を指定する。<br>
 > アップロードされたファイルを適切なディレクトリに保存するために使用する。
-
-**`redirect`**: `string`  
-HTTPリダイレクトのURL  
-> 特定のリクエストを別のURLにリダイレクトするために使用する。<br>
-> 例：リクエストされたページが別の場所に移動した場合に使用。
 
 ### 両方のコンテキストで使用可能
 **`location`**: `string`<br>
@@ -59,6 +49,12 @@ HTTPエラーコード + カスタムエラーページのパス
 > ディレクトリがリクエストされた際に返すデフォルトのファイルを指定する。<br>
 > nginxのindexに関しての説明 → [公式Document](https://nginx.org/en/docs/http/ngx_http_index_module.html)
 
+**`autoindex`**: `bool`  
+ディレクトリの内容をブラウザ上で表示するか（`on` | `off`）  
+> `on`に設定すると、指定したディレクトリの内容を一覧表示する。<br>
+> ディレクトリ内のファイル一覧をユーザーに提示したい場合に有効。
+> https://nginx.org/en/docs/http/ngx_http_autoindex_module.html
+
 <br><br><br>
 ## 参考サイト
 >HTTPステータスコード <br>
@@ -69,4 +65,5 @@ HTTPエラーコード + カスタムエラーページのパス
 
 > Nginx公式のconfig設定<br>
 > → [How nginx processes a request](https://nginx.org/en/docs/http/request_processing.html)<br>
-> → [Server names](https://nginx.org/en/docs/http/server_names.html)
+> → [Server names](https://nginx.org/en/docs/http/server_names.html)<br>
+> → [格ディレクティブの説明(context含む)](https://nginx.org/en/docs/http/ngx_http_core_module.html#error_page)<br>
