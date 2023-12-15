@@ -56,13 +56,7 @@ HTTPエラーコード + カスタムエラーページのパス
 > https://nginx.org/en/docs/http/ngx_http_autoindex_module.html
 
 <br><br><br>
-## 参考サイト
->HTTPステータスコード <br>
-> → [IIS での HTTP 状態コード](https://learn.microsoft.com/ja-jp/troubleshoot/developer/webapps/iis/www-administration-management/http-status-code)
-
-> configファイルのsample code、構造体、ファイル構造についての説明<br>
-> →[[Lv5] Webservの入り口](https://note.com/syamashi/n/nd215bd541b2e#bfea0ab4-61b5-4886-840f-b2142c09ed2a)
-
+### 参考サイト
 > Nginx公式のconfig設定<br>
 > → [How nginx processes a request](https://nginx.org/en/docs/http/request_processing.html)<br>
 > → [Server names](https://nginx.org/en/docs/http/server_names.html)<br>
