@@ -68,7 +68,6 @@ HTTPエラーコード + カスタムエラーページのパス
 > ディレクトリ内のファイル一覧をユーザーに提示したい場合に有効。
 > https://nginx.org/en/docs/http/ngx_http_autoindex_module.html
 
-<br>
 
 ### 参考サイト
 > Nginx公式のconfig設定<br>
