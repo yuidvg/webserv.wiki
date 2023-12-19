@@ -1,7 +1,7 @@
-## Directivesの設定と値の組合せ
+## NginxのDirectivesの設定と値の組合せ (後で消す)
 
 ### serverコンテキストのみで使用可能
-**`server_name`**: `string` | `int`  
+**`server_name`**: `string` 
 ホスト名 | ドメイン名 | NULL (これらの組合せ可能)
 > listenディレクティブにIPアドレスとポート番号を設定する事でサーバー名を省略できる。<br>
 > 未定義のサーバー名がリクエストされた場合、ステータスコード[444]を返す。<br>
