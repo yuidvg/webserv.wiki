@@ -2,13 +2,14 @@
 
 ### serverコンテキストのみで使用可能
 **`server_name`**: `string` | `int`  
-ホスト名 | ドメイン名 | IPアドレス | NULL (これらの組合せ可能)
+ホスト名 | ドメイン名 | NULL (これらの組合せ可能)
+> IPアドレスとポート番号の組合せでサーバー名を省略することができる。
 > 未定義のサーバー名がリクエストされた場合、ステータスコード[444]を返す。<br>
 > サーバー名のサンプルコードや詳細　→ https://nginx.org/en/docs/http/ngx_http_core_module.html#error_page<br>
 > サーバ名のマッチングに関しての説明 → [issue#19](https://github.com/yuidvg/webserv/issues/19#issuecomment-1857118449)
 
 **`listen`**: `int`  
-ポート番号 (オプションで _`default_server`_ `string型` を追加可能) <br>
+ポート番号 | IPアドレス (オプションで _`default_server`_ `string型` を追加可能) <br>
 > 複数のサーバーブロックが同じポートでリッスンしている場合、デフォルトサーバーが明示的に指定されていないと、最初のサーバーブロックがデフォルトサーバーとして扱われる。
 
 ### locationコンテキストのみで使用可能
