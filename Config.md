@@ -3,7 +3,7 @@
 ### serverコンテキストのみで使用可能
 **`server_name`**: `string` | `int`  
 ホスト名 | ドメイン名 | NULL (これらの組合せ可能)
-> IPアドレスとポート番号の組合せでサーバー名を省略することができる。
+> listenディレクティブにIPアドレスとポート番号を設定する事でサーバー名を省略できる。<br>
 > 未定義のサーバー名がリクエストされた場合、ステータスコード[444]を返す。<br>
 > サーバー名のサンプルコードや詳細　→ https://nginx.org/en/docs/http/ngx_http_core_module.html#error_page<br>
 > サーバ名のマッチングに関しての説明 → [issue#19](https://github.com/yuidvg/webserv/issues/19#issuecomment-1857118449)
