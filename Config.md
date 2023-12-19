@@ -1,3 +1,5 @@
+
+
 ### serverコンテキストのみで使用可能
 **`server_name`**: `string`
 > 受け取れる引数は1つのみ。(それ以外はerror)
