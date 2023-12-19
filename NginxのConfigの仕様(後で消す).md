@@ -1,4 +1,4 @@
-## NginxのDirectivesの設定と値の組合せ (後で消す)
+## NginxのDirectivesの設定と値の組合せ
 
 ### serverコンテキストのみで使用可能
 **`server_name`**: `string` 
