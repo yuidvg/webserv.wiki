@@ -1,4 +1,7 @@
 [Abstruct](https://www.icloud.com/freeform/020r0oJjYvgoj6yth9fZhmEvg#webserv)
+![image](https://github.com/yuidvg/webserv/assets/27997221/b9669e22-00c5-43d2-81a7-487094f4b61a)
+
+
 **実装の流れ**
 > 1. **configファイルを読み込む**<br>
 > configファイルの解析<br>
