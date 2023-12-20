@@ -35,6 +35,10 @@ CGIスクリプトのファイルパス
 **`upload_path`**: `string`  
 アップロードされたファイルの保存先パス  
 
+**HTTPリダイレクション**
+TODO:
+
+https://www.nginx.com/blog/creating-nginx-rewrite-rules/
 
 ### 両方のコンテキストで使用可能
 
