@@ -37,11 +37,10 @@ CGIスクリプトのファイルパス
 **`upload_path`**: `string`  
 アップロードされたファイルの保存先パス  
 
-**HTTPリダイレクション**
 **`return`**: `int` + `string`  
 HTTPエラーコード + リダイレクト先のパス
+> HTTPリダイレクション
 
-https://www.nginx.com/blog/creating-nginx-rewrite-rules/
 
 ### 両方のコンテキストで使用可能
 
