@@ -1,3 +1,5 @@
+### 課題概要
+
 
 
 ### serverコンテキストのみで使用可能
@@ -36,7 +38,8 @@ CGIスクリプトのファイルパス
 アップロードされたファイルの保存先パス  
 
 **HTTPリダイレクション**
-TODO:
+**`return`**: `int` + `string`  
+HTTPエラーコード + リダイレクト先のパス
 
 https://www.nginx.com/blog/creating-nginx-rewrite-rules/
 
