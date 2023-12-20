@@ -5,7 +5,8 @@
 > 2. **socket間通信**<br>
 > NonBlockingI/O多重化<br>
 > HTTPリクエストの解析<br>
-> [後]CGI<br>
+> CGIリクエストを送信する。<br>
+> CGIレスポンスを受け取る。<br>
 > HTTPレスポンスを作成&送信<br>
 > 
 > 3. **CGI**
