@@ -58,7 +58,9 @@ Accept-Language: en-US,en;q=0.5
 Accept-Encoding: gzip, deflate, br
 Connection: keep-alive
 ```
-**リクエストヘッダー**
+大文字・小文字を区別しない文字列の後にコロン (':') と、ヘッダーに応じた構造の値が続きます。値を含むヘッダー全体は 1 行で構成されており、とても長くなる場合もあります。
+
+* **リクエストヘッダー**
 
 ```Host: www.example.com
 User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/58.0.3029.110 Safari/537.36
@@ -66,16 +68,18 @@ Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0
 Accept-Language: en-US,en;q=0.5
 Accept-Encoding: gzip, deflate, br
 ```
+> [User-Agent](https://developer.mozilla.org/ja/docs/Web/HTTP/Headers/User-Agent), [Accept](https://developer.mozilla.org/ja/docs/Web/HTTP/Headers/Accept) などで、指定するとリクエストを変更するもの（[Accept-Language](https://developer.mozilla.org/ja/docs/Web/HTTP/Headers/Accept-Language) など）、状況を示すもの（[Referer](https://developer.mozilla.org/ja/docs/Web/HTTP/Headers/Referer) など）、条件を制約するもの（[If-None](https://developer.mozilla.org/ja/docs/Web/HTTP/Headers/If-None) など）があります。
+
+* **一般ヘッダー**
+
+``Connection: keep-alive``
+> メッセージ全体に適用されるもの。
 
 
-**一般ヘッダー**
+* **表現ヘッダー**
 
-'Connection: keep-alive'
-
-**表現ヘッダー**
-
-'Content-Length: 36'
-
+``Content-Length: 36``
+> [Content-Type](https://developer.mozilla.org/ja/docs/Web/HTTP/Headers/Content-Type) など、メッセージデータの下の形式や適用されているエンコーディングを説明します（メッセージの本体がある場合のみ存在します）。
 
 ### 3. ボディ
 `name=John+Doe&email=john@example.com`
