@@ -25,9 +25,10 @@ name=John+Doe&email=john@example.com
 **method**
 > 実行するアクションを表わす動詞 ([GET](https://developer.mozilla.org/ja/docs/Web/HTTP/Methods/GET)、[PUT](https://developer.mozilla.org/ja/docs/Web/HTTP/Methods/PUT)、[POST](https://developer.mozilla.org/ja/docs/Web/HTTP/Methods/POST) など) または名詞 (HEAD、OPTIONS)。例えば GET はリソースを取り込むこと、POST はデータをサーバーへ送信すること (リソースを作成または変更する、あるいは返送する一時的なドキュメントを生成する) ことを示します。
 
-※今回は、GET, POST, DELETEのみ。
+> ※今回は、GET, POST, DELETEのみ。
 
 **target**
+> 通常は URLですが、プロトコル、ポート番号、ドメインの絶対パスは通常、リクエストの状況から明らかにされます。リクエスト対象の形式は、HTTP メソッドにより異なります。
 
 **version**
 
