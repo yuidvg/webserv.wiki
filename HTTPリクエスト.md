@@ -1,5 +1,6 @@
 例
-```POST /cgi-bin/submit_form.cgi HTTP/1.1
+```
+POST /cgi-bin/submit_form.cgi HTTP/1.1
 Host: www.example.com
 User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/58.0.3029.110 Safari/537.36
 Content-Type: application/x-www-form-urlencoded
@@ -50,7 +51,8 @@ _**要請メソッドは、 文字大小区別。**_
 
 ### 2. ヘッダー
 
-```Host: www.example.com
+```
+Host: www.example.com
 User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/58.0.3029.110 Safari/537.36
 Content-Type: application/x-www-form-urlencoded
 Content-Length: 36
@@ -63,7 +65,8 @@ Connection: keep-alive
 
 * **リクエストヘッダー**
 
-```Host: www.example.com
+```
+Host: www.example.com
 User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/58.0.3029.110 Safari/537.36
 Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8
 Accept-Language: en-US,en;q=0.5
