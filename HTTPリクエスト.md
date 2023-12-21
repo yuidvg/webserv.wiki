@@ -12,7 +12,7 @@ Connection: keep-alive
 name=John+Doe&email=john@example.com
 ```
 
-### 構成要素
+## 構成要素
 1. リクエストライン
 2. ヘッダー
 3. ボディ
@@ -28,12 +28,27 @@ name=John+Doe&email=john@example.com
 > ※今回は、GET, POST, DELETEのみ。
 
 **target**
-> 通常は URLですが、プロトコル、ポート番号、ドメインの絶対パスは通常、リクエストの状況から明らかにされます。リクエスト対象の形式は、HTTP メソッドにより異なります。
+> 通常は URLですが、プロトコル、ポート番号、ドメインの絶対パスは通常、リクエストの状況から明らかにされます。リクエスト対象の形式は、HTTP メソッドにより異なります。以下のような形式があります。
+
+> * 最後に '?' とクエリー文字列がある絶対パス。これはオリジン形式とも呼ばれているもっとも一般的な形式であり、GET、POST、HEAD、OPTIONS メソッドで使用します。
+>   * `POST / HTTP/1.1`
+>   * `GET /background.png HTTP/1.0`
+>   * `HEAD /test.html?query=alibaba HTTP/1.1`
+>   * `OPTIONS /anypage.html HTTP/1.0`
+> * 完全な URL は絶対形式とも呼ばれ、主にプロキシーへ接続する際に GET で使用します。 
+> `GET https://developer.mozilla.org/ja/docs/Web/HTTP/Messages HTTP/1.1`
+> * ~ドメイン名とポート（省略可能。':' を前につける）で構成される、URL の authority の部分は認証形式と呼ばれます。これは CONNECT で HTTP トンネルを設定するときに限り使用されます。`CONNECT developer.mozilla.org:80 HTTP/1.1`~
+> * ~単純なアスタリスク ('*') であるアスタリスク形式は OPTIONS で使用され、サーバー全体を表します。 `OPTIONS * HTTP/1.1`~
+
+> ※今回、取り消し線は非対応でok。
 
 **version**
+> HTTP バージョン。これはメッセージの残りの部分の構造を定義しており、レスポンスで使用することを想定しているバージョンを示す役割もあります。
 
+> ※今回は、HTTP/1.1だけ対応でいいかも？
 
 ### 2. ヘッダー
+
 ```Host: www.example.com
 User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/58.0.3029.110 Safari/537.36
 Content-Type: application/x-www-form-urlencoded
@@ -43,12 +58,28 @@ Accept-Language: en-US,en;q=0.5
 Accept-Encoding: gzip, deflate, br
 Connection: keep-alive
 ```
+**リクエストヘッダー**
+
+```Host: www.example.com
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/58.0.3029.110 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8
+Accept-Language: en-US,en;q=0.5
+Accept-Encoding: gzip, deflate, br
+```
+
+
+**一般ヘッダー**
+
+'Connection: keep-alive'
+
+**表現ヘッダー**
+
+'Content-Length: 36'
 
 
 ### 3. ボディ
 `name=John+Doe&email=john@example.com`
 
 
-
-### 参考
+## 参考
 * [HTTP メッセージ](https://developer.mozilla.org/ja/docs/Web/HTTP/Messages)
