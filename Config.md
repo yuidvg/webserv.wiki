@@ -1,4 +1,4 @@
-### 課題概要
+### 各ディレクティブの設定
 Defaultの値が設定されている箇所はnginxの仕様に合わせている。
 
 ### serverコンテキストのみで使用可能
@@ -73,6 +73,7 @@ Default: autoindex off;<br>
 
 
 <br>
+
 # 課題要件
 > Choose the port and host of each ’server’.
 > 各「サーバー」のポートとホストを選択する。
