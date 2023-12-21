@@ -88,3 +88,5 @@ Accept-Encoding: gzip, deflate, br
 
 ## 参考
 * [HTTP メッセージ](https://developer.mozilla.org/ja/docs/Web/HTTP/Messages)
+* [RFC 9112 — HTTP/1.1](https://triple-underscore.github.io/http1-ja.html)
+* [RFC 9112 - HTTP/1.1 (RFC 9112) 日本語訳](https://tex2e.github.io/rfc-translater/html/rfc9112.html)
