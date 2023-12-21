@@ -58,7 +58,7 @@ Accept-Language: en-US,en;q=0.5
 Accept-Encoding: gzip, deflate, br
 Connection: keep-alive
 ```
-大文字・小文字を区別しない文字列の後にコロン (':') と、ヘッダーに応じた構造の値が続きます。値を含むヘッダー全体は 1 行で構成されており、とても長くなる場合もあります。
+大文字・小文字を区別しない文字列の後にコロン (':') と、ヘッダーに応じた構造の値が続きます。値を含むヘッダー全体は 1 行で構成されており、とても長くなる場合もあります。(Nginxでは、8192 byte以上はエラーとなる。)
 
 * **リクエストヘッダー**
 
@@ -81,10 +81,14 @@ Accept-Encoding: gzip, deflate, br
 ``Content-Length: 36``
 > [Content-Type](https://developer.mozilla.org/ja/docs/Web/HTTP/Headers/Content-Type) など、メッセージデータの下の形式や適用されているエンコーディングを説明します（メッセージの本体がある場合のみ存在します）。
 
+> 本体は、大きく 2 種類に分類される。
+> * 単一リソースの本体。1 個のファイルで構成され、[Content-Type](https://developer.mozilla.org/ja/docs/Web/HTTP/Headers/Content-Type) と [Content-Length](https://developer.mozilla.org/ja/docs/Web/HTTP/Headers/Content-Length) の 2 つのヘッダーで定義されます。
+> * [複数リソースの本体](https://developer.mozilla.org/ja/docs/Web/HTTP/Basics_of_HTTP/MIME_types#multipartform-data)。マルチパートの本体で構成され、それぞれが異なる情報を持ちます。これは主に、 [HTML フォーム](https://developer.mozilla.org/ja/docs/Learn/Forms)と関連付けられます。
+
 ### 3. ボディ
 `name=John+Doe&email=john@example.com`
 
-リクエストの最後の部分が本体 (body) です。本体が存在しないリクエストもあります。リソースを取り込むリクエストである GET, HEAD, DELETE, OPTIONS は通常、本体は不要です。サーバー内のデータを更新するためにデータを送信するリクエストもあり、 POST リクエストでよくあります（HTML フォームのデータを持つ）。
+リクエストの最後の部分が本体 (body) です。本体が存在しないリクエストもある。GET, HEAD, DELETE, OPTIONS は、ボディは不要。今回は、POSTメソッドでのみ必要となる(HTMLフォームのデータ)。
 
 ## 参考
 * [HTTP メッセージ](https://developer.mozilla.org/ja/docs/Web/HTTP/Messages)
