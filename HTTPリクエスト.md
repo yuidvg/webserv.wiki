@@ -22,6 +22,15 @@ name=John+Doe&email=john@example.com
 
 [method] [target] [version] "\r\n"
 
+**method**
+> 実行するアクションを表わす動詞 ([GET](https://developer.mozilla.org/ja/docs/Web/HTTP/Methods/GET)、[PUT](https://developer.mozilla.org/ja/docs/Web/HTTP/Methods/PUT)、[POST](https://developer.mozilla.org/ja/docs/Web/HTTP/Methods/POST) など) または名詞 (HEAD、OPTIONS)。例えば GET はリソースを取り込むこと、POST はデータをサーバーへ送信すること (リソースを作成または変更する、あるいは返送する一時的なドキュメントを生成する) ことを示します。
+
+※今回は、GET, POST, DELETEのみ。
+
+**target**
+
+**version**
+
 
 ### 2. ヘッダー
 ```Host: www.example.com
@@ -37,3 +46,8 @@ Connection: keep-alive
 
 ### 3. ボディ
 `name=John+Doe&email=john@example.com`
+
+
+
+### 参考
+* [HTTP メッセージ](https://developer.mozilla.org/ja/docs/Web/HTTP/Messages)
