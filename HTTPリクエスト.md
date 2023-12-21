@@ -12,4 +12,7 @@ Connection: keep-alive
 name=John+Doe&email=john@example.com
 ```
 
-aaa
+### 構成要素
+1. リクエストライン
+2. ヘッダー
+3. ボディ
