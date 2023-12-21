@@ -95,8 +95,30 @@ Accept-Encoding: gzip, deflate, br
 リクエストの最後の部分が本体 (body) です。本体が存在しないリクエストもある。GET, HEAD, DELETE, OPTIONS は、ボディは不要。今回は、POSTメソッドでのみ必要となる(HTMLフォームのデータ)。
 
 ## パースについて
-1. リクエストライン
+### データ構造
+```
+class HTTPParser
+{
+    private:
+		std::string				_method;     // リクエストメソッド
+		std::string				_url;        // リクエストターゲット
+		std::string				_version;    // リクエストHTTPバージョン
+		std::map<std::string, std::string>	_header;     // ヘッダーのキーとバリューをmapに格納
+		std::string				_body;       // 本体
+		int					_error_code; // 正常なら300, エラーならそれに応じたコード(404など)
+};
+```
 
+### パース方法
+1. リクエストライン
+> 堅牢性のために、リクエストラインを受信して解析することを期待しているサーバーは、リクエストラインの前に少なくとも1つの空の行（CRLF）を無視する必要があります。
+
+最初の空行は
+
+2. ヘッダー
+
+
+3. ボディ
 
 
 ## 課題要件
