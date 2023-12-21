@@ -84,6 +84,7 @@ Accept-Encoding: gzip, deflate, br
 ### 3. ボディ
 `name=John+Doe&email=john@example.com`
 
+リクエストの最後の部分が本体 (body) です。本体が存在しないリクエストもあります。リソースを取り込むリクエストである GET, HEAD, DELETE, OPTIONS は通常、本体は不要です。サーバー内のデータを更新するためにデータを送信するリクエストもあり、 POST リクエストでよくあります（HTML フォームのデータを持つ）。
 
 ## 参考
 * [HTTP メッセージ](https://developer.mozilla.org/ja/docs/Web/HTTP/Messages)
