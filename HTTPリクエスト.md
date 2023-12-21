@@ -94,6 +94,11 @@ Accept-Encoding: gzip, deflate, br
 
 リクエストの最後の部分が本体 (body) です。本体が存在しないリクエストもある。GET, HEAD, DELETE, OPTIONS は、ボディは不要。今回は、POSTメソッドでのみ必要となる(HTMLフォームのデータ)。
 
+## パースについて
+1. リクエストライン
+
+
+
 ## 課題要件
 • 少なくともGET、POST、DELETEのメソッドが必要です。
 
