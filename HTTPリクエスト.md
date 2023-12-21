@@ -24,6 +24,7 @@ name=John+Doe&email=john@example.com
 
 **method**
 > 実行するアクションを表わす動詞 ([GET](https://developer.mozilla.org/ja/docs/Web/HTTP/Methods/GET)、[PUT](https://developer.mozilla.org/ja/docs/Web/HTTP/Methods/PUT)、[POST](https://developer.mozilla.org/ja/docs/Web/HTTP/Methods/POST) など) または名詞 (HEAD、OPTIONS)。例えば GET はリソースを取り込むこと、POST はデータをサーバーへ送信すること (リソースを作成または変更する、あるいは返送する一時的なドキュメントを生成する) ことを示します。
+_**要請メソッドは、 文字大小区別。**_
 
 > ※今回は、GET, POST, DELETEのみ。
 
