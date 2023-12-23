@@ -1,5 +1,9 @@
 * [[Home]]
 
+* Formats
+  * [[CGI Request]]
+  * [[CGI Response]]
+
 * 処理の流れ
   * config読み込む
   * [[ソケット間通信]]
