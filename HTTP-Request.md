@@ -97,15 +97,16 @@ Accept-Encoding: gzip, deflate, br
 ## パースについて
 ### データ構造
 ```
-class HTTPParser
+struct ParsedRequest
 {
-    private:
-		std::string				_method;     // リクエストメソッド
-		std::string				_url;        // リクエストターゲット
-		std::string				_version;    // リクエストHTTPバージョン
-		std::map<std::string, std::string>	_header;     // ヘッダーのキーとバリューをmapに格納
-		std::string				_body;       // 本体
-		int					_error_code; // 正常なら300, エラーならそれに応じたコード(404など)
+	const std::string							method;
+	const std::string							uri;
+	const std::string							version;
+	const std::map<std::string, std::string>	header;
+	const std::string							body;
+
+	ParsedRequest(const std::string &m, const std::string &u, const std::string &v, const std::map<std::string, std::string> &h, const std::string &b) 
+			: method(m), uri(u), version(v), header(h), body(b) {}
 };
 ```
 
