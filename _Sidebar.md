@@ -12,5 +12,5 @@
   * [[ソケット間通信]]
   * [[HTTP Request]]
   * [[CGI]]
-  * [[HTTPレスポンス]]
+  * [[HTTP Responce]]
 * [[参考サイト・書籍]]
