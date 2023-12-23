@@ -1,6 +1,7 @@
 * [[Home]]
 
 * Data Structures
+  * [[Config]]
   * [[HTTP Request]]
   * [[HTTP Response]]
   * [[CGI Request]]
