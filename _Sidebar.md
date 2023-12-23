@@ -9,4 +9,7 @@
   * [[CGI Request]]
   * [[CGI Response]]
 
+* Utils
+  * [[Result型]]
+
 * [[参考サイト・書籍]]
