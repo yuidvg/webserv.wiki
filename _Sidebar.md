@@ -1,6 +1,8 @@
 * [[Home]]
 
 * Formats
+  * [[HTTP Request]]
+  * [[HTTP Response]]
   * [[CGI Request]]
   * [[CGI Response]]
 
