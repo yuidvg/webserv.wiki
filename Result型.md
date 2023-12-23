@@ -16,7 +16,7 @@ class Result
 
 		bool	ok() const;
 
-		T		unwrap();
-		E		unwrapErr();
+		T	unwrap();
+		E	unwrapErr();
 };
 ```
