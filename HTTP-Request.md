@@ -99,11 +99,11 @@ Accept-Encoding: gzip, deflate, br
 ```
 struct ParsedRequest
 {
-	const std::string							method;
-	const std::string							uri;
-	const std::string							version;
+	const std::string				method;
+	const std::string				uri;
+	const std::string				version;
 	const std::map<std::string, std::string>	header;
-	const std::string							body;
+	const std::string				body;
 
 	ParsedRequest(const std::string &m, const std::string &u, const std::string &v, const std::map<std::string, std::string> &h, const std::string &b) 
 			: method(m), uri(u), version(v), header(h), body(b) {}
