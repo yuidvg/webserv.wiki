@@ -1,5 +1,7 @@
 * [[Home]]
 
+* [[Rules]]
+
 * Data Structures
   * [[Config]]
   * [[HTTP Request]]
