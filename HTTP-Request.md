@@ -134,6 +134,23 @@ struct ParsedRequest
 
 
 **3. ボディ**
+* chunk方式
+チャンク方式を使えば、検索やライブ配信などで効率的な転送ができる。
+チャンクのサイズを逐次取得し、そのサイズ分読み込む。
+
+例
+```
+7
+Mozilla
+9
+Developer
+7
+Network
+0
+```
+
+* それ以外
+
 
 
 ## 課題要件
@@ -144,3 +161,4 @@ struct ParsedRequest
 * [HTTP メッセージ](https://developer.mozilla.org/ja/docs/Web/HTTP/Messages)
 * [RFC 9112 — HTTP/1.1](https://triple-underscore.github.io/http1-ja.html)
 * [RFC 9112 - HTTP/1.1 (RFC 9112) 日本語訳](https://tex2e.github.io/rfc-translater/html/rfc9112.html)
+＊ [GolangでHTTP/1.1のチャンク受信をやってみた](https://baubaubau.hatenablog.com/entry/2017/11/19/133212#TCP%E3%82%BD%E3%82%B1%E3%83%83%E3%83%88%E3%82%92%E9%96%8B%E3%81%8D%E3%83%AA%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88%E3%82%92%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E3%81%AB%E6%8A%95%E3%81%92%E3%82%8B)
