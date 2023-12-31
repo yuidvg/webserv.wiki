@@ -34,10 +34,10 @@ Default: listen 80;
 > この指定により、特定のルートに対するリクエストメソッドを制限することができる。
 > メソッドは最大3つまで指定できる
 
-**`cgi_extensions`**: `vector<string>`
+**`cgi_extensions`**: `vector<string>`<br>
 cgiを実行すべきextensions
 
-**`cgi_path`**: `string`  
+**`cgi_path`**: `string`  <br>
 CGIスクリプトのファイルパス  
 > CGIスクリプトはサーバー側で動的なコンテンツを生成するために使用される。
 
@@ -144,3 +144,45 @@ be using regexp):
 
 >>> You must provide some configuration files and default basic files to test and demonstrate every feature works during evaluation.
 >>> 評価中に各機能が動作することをテストし、示すために、いくつかの設定ファイルとデフォルトの基本ファイルを提供する必要があります。
+
+### example
+```config
+server {
+  server_name localhost;
+  listen 80;
+
+  location / {
+    allow_method GET;
+
+    root /var/www/html;
+    index index.html;
+
+    error_page 500 /server_error_page.html;
+    error_page 404 /not_found.html;
+  }
+
+  location /upload {
+    allow_method GET POST DELETE;
+
+    client_max_body_size 1048576;
+
+    root /var/www/user_uploads;
+    autoindex on;
+  }
+}
+
+server {
+  listen 8080;
+  server_name www.webserv.com;
+
+  location / {
+    root /var/www/html;
+    cgi_path /bin/bash;
+    index index.html;
+  }
+	
+  location /redirect/ {
+		return 301 https://42tokyo.jp;
+  }
+}
+```
