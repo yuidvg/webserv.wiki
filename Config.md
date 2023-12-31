@@ -34,6 +34,9 @@ Default: listen 80;
 > この指定により、特定のルートに対するリクエストメソッドを制限することができる。
 > メソッドは最大3つまで指定できる
 
+**`cgi_extensions`**: `vector<string>`
+cgiを実行すべきextensions
+
 **`cgi_path`**: `string`  
 CGIスクリプトのファイルパス  
 > CGIスクリプトはサーバー側で動的なコンテンツを生成するために使用される。
