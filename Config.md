@@ -78,71 +78,71 @@ Default: autoindex off;<br>
 <br>
 
 # 課題要件
-> Choose the port and host of each ’server’.
+> Choose the port and host of each ’server’.<br>
 > 各「サーバー」のポートとホストを選択する。
 
->Setup the server_names or not.
+>Setup the server_names or not.<br>
 >サーバー名を設定する、または設定しない。
 
 > The first server for a host:port will be the default for this host:port (that means
-it will answer to all the requests that don’t belong to an other server).
+it will answer to all the requests that don’t belong to an other server).<br>
 >  特定のホスト:ポートに対して最初に定義されたサーバーが、そのホスト:ポートのデフォルトサーバーになります
 
-> Setup default error pages.
+> Setup default error pages.<br>
 > デフォルトのエラーページの設定
 
-> Limit client body size
+> Limit client body size<br>
 > クライアントのボディサイズの制限の設定
 
 > Setup routes with one or multiple of the following rules/configuration (routes wont
-be using regexp):
+be using regexp):<br>
 >  特定のURIに対するルーティングの設定。
->> Define a list of accepted HTTP methods for the route.
+>> Define a list of accepted HTTP methods for the route.<br>
 >> ルートに対して許可されるHTTPメソッドのリストを定義。
 
->> Define HTTP redirections.
+>> Define HTTP redirections.<br>
 >> HTTPリダイレクションを定義。
 
->> Define the directory or file where files will be searched (for example, if the URL /kapouet is routed to /tmp/www, then the URL /kapouet/pouic/toto/pouet will become /tmp/www/pouic/toto/pouet).
+>> Define the directory or file where files will be searched (for example, if the URL /kapouet is routed to /tmp/www, then the URL /kapouet/pouic/toto/pouet will become /tmp/www/pouic/toto/pouet).<br>
 >> ファイルが検索されるディレクトリまたはファイルを定義（例：URL /kapouetが/tmp/wwwにルートされている場合、URL /kapouet/pouic/toto/pouetは/tmp/www/pouic/toto/pouetになります）。
 
->> Turn on or off directory listing.
+>> Turn on or off directory listing.<br>
 >> ディレクトリリスティングをオンまたはオフにする。
 
->> Set a default file to answer if the request is a directory.
+>> Set a default file to answer if the request is a directory.<br>
 >> リクエストがディレクトリである場合に応答するデフォルトファイルを設定。
 
->> Execute CGI based on certain file extensions (for example, .php).
+>> Execute CGI based on certain file extensions (for example, .php).<br>
 >> 特定のファイル拡張子（例：.php）に基づいてCGIを実行。
 
->> Make it work with POST and GET methods.
+>> Make it work with POST and GET methods.<br>
 >> POSTとGETメソッドで動作するようにする。
 
->> Make the route able to accept uploaded files and configure where they should be saved.
+>> Make the route able to accept uploaded files and configure where they should be saved.<br>
 >> ルートがアップロードされたファイルを受け入れ、それらが保存される場所を設定する。
 
->>> Do you wonder what a [CGI](https://en.wikipedia.org/wiki/Common_Gateway_Interface) is?
+>>> Do you wonder what a [CGI](https://en.wikipedia.org/wiki/Common_Gateway_Interface) is?<br>
 >>> CGIが何か疑問に思いますか？
 
->>> Because you won’t call the CGI directly, use the full path as PATH_INFO.
+>>> Because you won’t call the CGI directly, use the full path as PATH_INFO.<br>
 >>> CGIを直接呼び出さないため、完全なパスをPATH_INFOとして使用します。
 
->>> Just remember that, for chunked request, your server needs to unchunk it, the CGI will expect EOF as end of the body.
+>>> Just remember that, for chunked request, your server needs to unchunk it, the CGI will expect EOF as end of the body.<br>
 >>> チャンクされたリクエストの場合、サーバーはそれをアンチャンクする必要があり、CGIは本文の終わりとしてEOFを期待することを覚えておいてください。
 
->>> Same things for the output of the CGI. If no content_length is returned from the CGI, EOF will mark the end of the returned data.
+>>> Same things for the output of the CGI. If no content_length is returned from the CGI, EOF will mark the end of the returned data.<br>
 >>> CGIの出力についても同様です。CGIからcontent_lengthが返されない場合、EOFが返されたデータの終わりを示します。
 
->>> Your program should call the CGI with the file requested as first argument.
+>>> Your program should call the CGI with the file requested as first argument.<br>
 >>> プログラムは、最初の引数として要求されたファイルでCGIを呼び出すべきです。
 
->>> The CGI should be run in the correct directory for relative path file access.
+>>> The CGI should be run in the correct directory for relative path file access.<br>
 >>> CGIは相対パスファイルアクセスのために正しいディレクトリで実行されるべきです。
 
->>> Your server should work with one CGI (php-CGI, Python, and so forth).
+>>> Your server should work with one CGI (php-CGI, Python, and so forth).<br>
 >>> サーバーは1つのCGI（php-CGI、Pythonなど）で動作するようにすべきです。
 
->>> You must provide some configuration files and default basic files to test and demonstrate every feature works during evaluation.
+>>> You must provide some configuration files and default basic files to test and demonstrate every feature works during evaluation.<br>
 >>> 評価中に各機能が動作することをテストし、示すために、いくつかの設定ファイルとデフォルトの基本ファイルを提供する必要があります。
 
 ### example
@@ -186,3 +186,8 @@ server {
   }
 }
 ```
+
+
+## 参考
+課題PDF
+https://github.com/JUNNETWORKS/42-webserv/blob/main/docs/configuration.md
