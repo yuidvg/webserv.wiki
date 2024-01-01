@@ -23,6 +23,7 @@ Default: listen 80;
 **`location`**: `string`<br>
 
 リクエストURIに対する設定を定義 <br>
+locationは前方一致、location_backの場合は後方一致<br>
 > プレフィックスロケーションが最長のものが優先される。
 > ネストは使用禁止。
 > ワイルドカードと正規表現は使用禁止。
@@ -34,12 +35,8 @@ Default: listen 80;
 > この指定により、特定のルートに対するリクエストメソッドを制限することができる。
 > メソッドは最大3つまで指定できる
 
-**`cgi_extensions`**: `vector<string>`<br>
-cgiを実行すべきextensions
-
-**`cgi_path`**: `string`  <br>
-CGIスクリプトのファイルパス  
-> CGIスクリプトはサーバー側で動的なコンテンツを生成するために使用される。
+**`cgi_executor `**: `std::string`<br>
+cgiを実行する拡張子。拡張子には複数の種類が設定できる(例:.php)
 
 **`upload_path`**: `string`  
 アップロードされたファイルの保存先パス  
