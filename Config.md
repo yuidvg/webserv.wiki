@@ -189,5 +189,5 @@ server {
 
 
 ## 参考
-課題PDF
+課題PDF<br>
 https://github.com/JUNNETWORKS/42-webserv/blob/main/docs/configuration.md
