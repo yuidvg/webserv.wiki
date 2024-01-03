@@ -41,7 +41,8 @@ cgiを実行する拡張子。拡張子には複数の種類が設定できる(�
 **`upload_path`**: `string`  
 アップロードされたファイルの保存先パス  
 
-**`return`**: `int` + `string`  
+**`return`**: `std::map<int, std::string>`  
+リダイレクト<br>
 HTTPエラーコード + リダイレクト先のパス
 > HTTPリダイレクション
 
@@ -50,7 +51,7 @@ HTTPエラーコード + リダイレクト先のパス
 
 **`root`**: `string`<br>
 ドキュメントのルートディレクトリのパス<br>
-**`error_page`**: `int` + `string`  
+**`error_page`**: `std::map<int, std::string>`  
 HTTPエラーコード + カスタムエラーページのパス  
 > 複数のエラーコードに対して同じエラーページを設定することは出来ない。
 
