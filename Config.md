@@ -1,5 +1,5 @@
 ### 各ディレクティブの設定
-Defaultの値が設定されている箇所はnginxの仕様に合わせている。
+Defaultの値が設定されている箇所はnginxに合わせている。
 
 ### serverコンテキストのみで使用可能
 **`server_name`**: `string`<br>
