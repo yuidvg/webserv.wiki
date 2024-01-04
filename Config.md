@@ -77,6 +77,11 @@ Default: autoindex off;<br>
 <br>
 
 # 課題要件
+```
+You can get some inspiration from the ’server’ part of NGINX configuration file.
+NGINX 設定ファイルの「サーバー」部分からインスピレーションを得ることができます
+```
+
 > Choose the port and host of each ’server’.<br>
 > 各「サーバー」のポートとホストを選択する。
 
