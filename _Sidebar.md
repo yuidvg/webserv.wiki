@@ -4,13 +4,12 @@
 
 * Data Structures
   * [[Config]]
-    * [[Port番号]]
   * [[HTTP Request]]
   * [[HTTP Response]]
   * [[CGI Request]]
   * [[CGI Response]]
-
-* Utils
   * [[Result型]]
+* Utils
+  * [[Port番号]]
 
 * [[参考サイト・書籍]]
