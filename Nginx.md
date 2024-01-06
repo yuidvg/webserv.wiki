@@ -1,5 +1,12 @@
 [公式ドキュメント](https://nginx.org/en/docs/)<br><br>
-**Nginxとは**
+
+### 参考サイト
+> Nginx公式のconfig設定<br>
+> → [How nginx processes a request](https://nginx.org/en/docs/http/request_processing.html)<br>
+> → [Server names](https://nginx.org/en/docs/http/server_names.html)<br>
+> → [格ディレクティブの説明(context含む)](https://nginx.org/en/docs/http/ngx_http_core_module.html#error_page)<br>
+> → Nginxの優先順位について[#19](https://github.com/yuidvg/webserv/issues/19)
+
 > webサーバーのアーキテクチャ<br>
 > [2015年Webサーバアーキテクチャ序論](https://blog.yuuk.io/entry/2015-webserver-architecture)
 
@@ -74,3 +81,4 @@ HTTPエラーコード + カスタムエラーページのパス
 > → [How nginx processes a request](https://nginx.org/en/docs/http/request_processing.html)<br>
 > → [Server names](https://nginx.org/en/docs/http/server_names.html)<br>
 > → [格ディレクティブの説明(context含む)](https://nginx.org/en/docs/http/ngx_http_core_module.html#error_page)<br>
+> → Nginxの優先順位についての#19
