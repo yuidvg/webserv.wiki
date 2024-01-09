@@ -1,5 +1,14 @@
 [公式ドキュメント](https://nginx.org/en/docs/)<br><br>
 
+
+# Nginxの使い方
+環境:M1mac
+
+brew経由でnginxのinstall
+`brew install nginx`
+
+# Config
+
 ### 参考サイト
 > Nginx公式のconfig設定<br>
 > → [How nginx processes a request](https://nginx.org/en/docs/http/request_processing.html)<br>
@@ -74,11 +83,3 @@ HTTPエラーコード + カスタムエラーページのパス
 > `on`に設定すると、指定したディレクトリの内容を一覧表示する。<br>
 > ディレクトリ内のファイル一覧をユーザーに提示したい場合に有効。
 > https://nginx.org/en/docs/http/ngx_http_autoindex_module.html
-
-
-### 参考サイト
-> Nginx公式のconfig設定<br>
-> → [How nginx processes a request](https://nginx.org/en/docs/http/request_processing.html)<br>
-> → [Server names](https://nginx.org/en/docs/http/server_names.html)<br>
-> → [格ディレクティブの説明(context含む)](https://nginx.org/en/docs/http/ngx_http_core_module.html#error_page)<br>
-> → Nginxの優先順位についての#19
