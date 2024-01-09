@@ -1,3 +1,4 @@
+## Format
 ```
 HTTP-Resoponse = status-line CRLF
                    *( field-line CRLF )
