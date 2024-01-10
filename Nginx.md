@@ -1,18 +1,34 @@
 [公式ドキュメント](https://nginx.org/en/docs/)<br><br>
 
 
-# Nginxの使い方
+### Install方法
 環境:M1mac
 
-brew経由でnginxのinstall
+**brew経由でnginxのinstall**<br>
 `brew install nginx`
 
+### Nginxの使い方
+**brew経由**<br>
+> 起動<br>
+> `brew services start nginx`
+> 
+> 停止<br>
+> `brew services stop nginx`
+<br><br>
 
-`/opt/homebrew/etc/nginx/nginx.conf`
+直接起動<br>
+`sudo <nginxのpath>`
+
+直接停止<br>
+`sudo <nginxのpath> -s stop`
+
+使用中のconfigのパスを表示<br>
+`nginx -t`
 
 # Config
 
-```nginx.conf
+### nginx.conf
+```
 
 #user  nobody;
 worker_processes  1;
