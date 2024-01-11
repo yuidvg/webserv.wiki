@@ -122,3 +122,5 @@ server {
 ## 参考
 課題PDF<br>
 https://github.com/JUNNETWORKS/42-webserv/blob/main/docs/configuration.md
+RFC 3986<br>
+https://datatracker.ietf.org/doc/html/rfc3986#autoid-69
