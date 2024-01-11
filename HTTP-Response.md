@@ -36,7 +36,14 @@ media-type = type "/" subtype parameters
 type = token
 subtype = token
 ```
-Example
-```
-Content-Type: text/html; charset=ISO-8859-4
-```
+Example: `Content-Type: text/html; charset=ISO-8859-4`
+
+### Location
+Required when 3xx status. Indicates the url to redirect.
+Expression: `Location = URI-reference`<br>
+Example: `Location: http://www.example.net/index.html`
+
+### Allow
+Required when [405 (Method Not Allowed)](https://datatracker.ietf.org/doc/html/rfc9110#status.405) status. Indicates the methods allowed.
+Expression: `Allow = #method`<br>
+Example: `Allow: GET, POST, DELETE`
