@@ -1,3 +1,8 @@
+[RustでJSONパーサーをフルスクラッチで実装する
+](https://qiita.com/togatoga/items/9d600e20325775f09547#json%E3%83%91%E3%83%BC%E3%82%B5%E3%83%BC%E3%81%AE%E5%AE%9F%E8%A3%85)<br>
+↑このサイトを参考にパースを行っていく。
+
+
 ### 各ディレクティブの設定
 Defaultの値が設定されている箇所はnginxに合わせている。
 
