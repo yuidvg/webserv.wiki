@@ -44,6 +44,6 @@ Expression: `Location = URI-reference`<br>
 Example: `Location: http://www.example.net/index.html`
 
 ### Allow
-Required when [405 (Method Not Allowed)](https://datatracker.ietf.org/doc/html/rfc9110#status.405) status. Indicates the methods allowed.
+Required when [405 (Method Not Allowed)](https://datatracker.ietf.org/doc/html/rfc9110#status.405) status. Indicates the methods allowed.<br>
 Expression: `Allow = #method`<br>
 Example: `Allow: GET, POST, DELETE`
