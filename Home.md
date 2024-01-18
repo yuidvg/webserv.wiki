@@ -1,5 +1,6 @@
 [Abstruct](https://www.icloud.com/freeform/020r0oJjYvgoj6yth9fZhmEvg#webserv)
 ![image](https://github.com/yuidvg/webserv/assets/27997221/b9669e22-00c5-43d2-81a7-487094f4b61a)
+<img width="2941" alt="image" src="https://github.com/yuidvg/webserv/assets/27997221/9bee19fc-40d3-4505-8849-6e9bf7c47478">
 
 
 **実装の流れ**
