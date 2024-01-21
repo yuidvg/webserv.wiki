@@ -59,7 +59,7 @@ Accept-Language: en, mi
 ```
 ### Server response:
 ```
-HTTP/1.1 200 OK
+HTTP/1.1 200
 Date: Mon, 27 Jul 2009 12:28:53 GMT
 Server: Apache
 Last-Modified: Wed, 22 Jul 2009 19:15:56 GMT
@@ -71,3 +71,61 @@ Content-Type: text/plain
 
 Hello World! My content includes a trailing CRLF.
 ```
+
+## POST
+
+A POST request is often used to submit data to the server, such as form data or file uploads. In this example, the client sends a POST request to submit form data to the server.
+
+**Client request:**
+
+```
+POST /submit-form HTTP/1.1
+Host: www.example.com
+User-Agent: curl/7.64.1
+Accept-Language: en
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 32
+
+name=John+Doe&email=john@example.com
+```
+
+**Server response:**
+
+```
+HTTP/1.1 200
+Date: Tue, 28 Jul 2009 12:28:53 GMT
+Server: Apache
+Content-Length: 46
+Content-Type: text/html
+
+<html><body>Form submitted successfully.</body></html>
+```
+
+In this example, the client sends a POST request with URL-encoded form data. The server processes the data and responds with a confirmation message.
+
+## DELETE
+
+A DELETE request is used to request the deletion of a specified resource on the server. Here, the client requests the deletion of a resource.
+
+**Client request:**
+
+```
+DELETE /item/12345 HTTP/1.1
+Host: www.example.com
+User-Agent: curl/7.64.1
+Accept-Language: en
+```
+
+**Server response:**
+
+```
+HTTP/1.1 200
+Date: Wed, 29 Jul 2009 15:20:53 GMT
+Server: Apache
+Content-Length: 34
+Content-Type: text/html
+
+<html><body>Item deleted.</body></html>
+```
+
+In this DELETE request example, the client requests the deletion of the resource identified by `/item/12345`. The server confirms the successful deletion of the item with a simple HTML response.
