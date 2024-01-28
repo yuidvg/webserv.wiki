@@ -7,7 +7,7 @@
 Defaultの値が設定されている箇所はnginxに合わせている。
 
 ### serverコンテキストのみで使用可能
-**`server_name`**: `string`<br>
+**`server_name`**: `string`  
 Default: server_name "";
 > 受け取れる引数は1つのみ。(それ以外はerror)<br>
 > server_nameを必ず設定する必要がある。<br>
