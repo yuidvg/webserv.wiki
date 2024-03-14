@@ -7,7 +7,7 @@
 **brew経由でnginxのinstall**<br>
 `brew install nginx`
 
-### Nginxの使い方
+## Nginxの使い方
 **brew経由**<br>
 > 起動<br>
 > `brew services start nginx`
@@ -24,6 +24,9 @@
 
 使用中のconfigのパスを表示<br>
 `nginx -t`
+
+### アクセス方法
+`curl http://localhost:80`
 
 # Config
 
